@@ -2,6 +2,8 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.1.2.
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/40d41f73-04b3-48a5-9639-35472f16708f/deploy-status)](https://app.netlify.com/sites/akshay-pramod/deploys)
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4000/`. The app will automatically reload if you change any of the source files.
