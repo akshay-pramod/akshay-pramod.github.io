@@ -1,55 +1,121 @@
-<!-- <mat-card class="image">
-<p>Hi</p>
-</mat-card> -->
-<div class="main">
-<mat-card  *ngIf="code == false">
-        <span style="font-size: 2em;">Welcome, User!</span><br><br>
-        <mat-form-field appearance="outline" style="width:100%;">
-                <mat-label>Access Code</mat-label>
-                <input matInput required #id style="width:100%;" type="password">
-              </mat-form-field>
-              <button mat-flat-button color="primary" (click)="validate(id.value)">Submit</button>
-            
-    </mat-card>
-</div>
-<div class="main" *ngIf="code">
+<div class="size">
   <mat-card>
     <p class="name">
       Akshay Pramod
     </p>
-    <br>
-    <mat-accordion>
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <mat-panel-title>
-            Profile
-          </mat-panel-title>
-        </mat-expansion-panel-header>
-        <!-- <i class="fas fa-signature"></i>  -->
+    <br />
+    <mat-tab-group>
+      <mat-tab label="Dossier">
+        <h2>Profession</h2>
+        <div class="data">
+          <span>Junior Solutions Engineer</span><br />
+          <span>Meltwater</span><br />
+          <span style="color: gray"
+            >Full Stack Developer | DevOps Engineer</span
+          >
+        </div>
+        <h2>Education</h2>
+        <div class="data">
+          <span>MCA</span><br />
+          <span>Ramaiah Institute of Technology</span><br />
+        </div>
+        <h2>Personal</h2>
+        <div class="data">
+          <span>Tourer</span><br />
+          <span>Humorous</span><br />
+          <span>Football Player</span><br />
+          <span>Biking Enthusiast</span><br />
+          <span>Technology Enthusiast</span><br />
+          <span></span><br />
+        </div>
+      </mat-tab>
+      <mat-tab label="Code Repo">
+        <mat-list>
+          <h3 mat-subheader>Programming Languages</h3>
+          <mat-list-item>
+            <h4 mat-line>C</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-list-item>
+            <h4 mat-line>C++</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-list-item>
+            <h4 mat-line>Python</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-list-item>
+            <h4 mat-line>Java</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-divider></mat-divider>
+          <h3 mat-subheader>Scripting Languages</h3>
+          <mat-list-item>
+              <h4 mat-line>JavaScript</h4>
+              <p mat-line>%</p>
+            </mat-list-item>
+            <mat-list-item>
+                <h4 mat-line>TypeScript</h4>
+                <p mat-line>%</p>
+              </mat-list-item>
+              <mat-divider></mat-divider>
+              <h3 mat-subheader>Frameworks</h3>
+              <mat-list-item>
+                  <h4 mat-line>Angular</h4>
+                  <p mat-line>%</p>
+                </mat-list-item>
+                <mat-list-item>
+                    <h4 mat-line>AngularJS</h4>
+                    <p mat-line>%</p>
+                  </mat-list-item>
+                  <mat-list-item>
+                      <h4 mat-line>NodeJS</h4>
+                      <p mat-line>%</p>
+                    </mat-list-item>
+        <mat-divider></mat-divider>
+        <h3 mat-subheader>Other Languages</h3>
+        <mat-list-item>
+            <h4 mat-line>HTML5</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-list-item>
+              <h4 mat-line>CSS3</h4>
+              <p mat-line>%</p>
+            </mat-list-item>
+            <mat-list-item>
+                <h4 mat-line>PHP</h4>
+                <p mat-line>%</p>
+              </mat-list-item>
+              <mat-divider></mat-divider>
+        <h3 mat-subheader>Environments</h3>
+        <mat-list-item>
+            <h4 mat-line>Web</h4>
+            <p mat-line>%</p>
+          </mat-list-item>
+          <mat-list-item>
+              <h4 mat-line>Android</h4>
+              <p mat-line>%</p>
+            </mat-list-item>
+            <mat-list-item>
+                <h4 mat-line>iOS</h4>
+                <p mat-line>%</p>
+              </mat-list-item>
+      </mat-list>
+      </mat-tab>
+      <mat-tab label="Contact"> 
+          <mat-list>
+              <h3 mat-subheader>Professional</h3>
+              <mat-list-item>
+                <h4 mat-line>akshay.pramod@meltwater.com</h4>
+              </mat-list-item>
+              <h3 mat-subheader>Personal</h3>
+              <mat-list-item>
+                <h4 mat-line>akshaypramod09@gmail.com</h4>
+              </mat-list-item>
+              </mat-list>
+      </mat-tab>
+    </mat-tab-group>
 
-        <i class="fas fa-user-circle"></i> &nbsp;<span class="title"
-          >Jr Solutions Engineer</span
-        ><br />
-        <i class="fas fa-building"></i> &nbsp;<span class="company"
-          >Meltwater</span
-        >
-        <br />
-        <i class="fas fa-envelope"></i> &nbsp;<span class="mail1"
-          >akshay.pramod@meltwater.com</span
-        >
-        <br />
-        <i class="fab fa-linkedin"></i>&nbsp;<a href="https://www.linkedin.com/in/akshay-pramod-616573104">&nbsp;<span>LinkedIn Profile</span></a>
-        <br>
-        <i class="fas fa-map-marker-alt"></i>&nbsp;<span class="address">
-                73, Outer Ring Rd, Dollar Layout, 3rd Phase, J. P. Nagar, Bengaluru, Karnataka 560078
-        </span>
-        <br /><br>
-        <i class="fas fa-envelope"></i> &nbsp;<span class="mail2"
-          >akshaypramod09@gmail.com</span
-        ><span style="color: silver;">(P)</span>
-      </mat-expansion-panel>
-    </mat-accordion>
-    <br>
-    <button mat-flat-button color="primary" (click)="close()">Close</button>
+    <!-- <button mat-flat-button color="primary" (click)="close()">Close</button> -->
   </mat-card>
 </div>

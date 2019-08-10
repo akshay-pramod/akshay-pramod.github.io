@@ -9,6 +9,7 @@ export class AppComponent {
   title = "Akshay";
   code: boolean = false;
 
+
   validate(id) {
     console.log(id);
     if (id == "1234") {
