@@ -16,6 +16,15 @@
   <p style="text-align: justify;">That's all I have for now. More information coming soon. Building awesome websites is one of my hobby, so you will witness something really cool the next time you visit my website</p>
   <!-- <img src="../assets/imgages/1.JPG" style="width:100%" /> -->
 </mat-card>
+<br>
+<div class="size">
+<mat-form-field appearance="outline" class="example-full-width" color="accent">
+  <mat-label>Type your heart out!</mat-label>
+  <input matInput placeholder="Placeholder" autofocus #something>
+</mat-form-field>
+<button mat-flat-button color="warn" (click)="Done(something.value)">Done</button>
+
+</div>
 <!-- <div class="content">
     
     <div class="card">

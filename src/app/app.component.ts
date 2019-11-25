@@ -22,4 +22,8 @@ export class AppComponent {
   close() {
     this.code = false;
   }
+  Done(value){
+    console.log("VAL: ",value);
+    window.alert("Wow!");
+  }
 }
